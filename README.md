@@ -47,3 +47,8 @@ Licensed under the Apache License. See [LICENSE](/LICENSE)
 John Rofrano, Senior Technical Staff Member, DevOps Champion, @ IBM Research
 
 ## <h3 align="center"> © IBM Corporation 2023. All rights reserved. <h3/>
+
+
+## Certification
+
+[![IBM TDD](https://img.shields.io/badge/IBM-TEST%20DRIVEN%20DEVELOPMENT-006699?style=for-the-badge)](https://www.credly.com/earner/earned/badge/7ee511ca-92e6-4467-a1a4-3db6733e8c5e)
